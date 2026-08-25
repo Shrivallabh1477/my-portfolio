@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shrivallabh Patil | AI & Data Science</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090b10;--panel:#11141c;--text:#f5f7fb;--muted:#a5abba;--line:rgba(255,255,255,.10);--accent:#9cff57;--accent2:#6de0ff}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 10%,rgba(109,224,255,.10),transparent 27%),radial-gradient(circle at 80% 18%,rgba(156,255,87,.08),transparent 25%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 28px}
+nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);width:min(1120px,calc(100% - 32px));z-index:20;background:rgba(12,14,20,.72);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:18px;padding:12px 18px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:"DM Mono";font-size:14px;font-weight:bold}.logo b{color:var(--accent)}.navlinks{display:flex;gap:22px;font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--accent)}
+.hero{min-height:100vh;display:grid;place-items:center;padding-top:80px}.eyebrow{font-family:"DM Mono";font-size:12px;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}
+h1{font-size:clamp(52px,9vw,112px);line-height:.93;letter-spacing:-6px;margin:18px 0}.outline{-webkit-text-stroke:1px rgba(255,255,255,.42);color:transparent}.intro{max-width:660px;color:var(--muted);font-size:17px;line-height:1.8}
+.actions{display:flex;gap:14px;margin-top:30px}.btn{padding:14px 20px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:14px}.primary{background:var(--accent);color:#071000;border-color:var(--accent)}.card{background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:28px}
+.profile{min-height:450px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}.orb{width:180px;height:180px;border-radius:50%;margin:auto;background:radial-gradient(circle at 32% 30%,#dffffc 0 8%,var(--accent2) 9%,#5668ff 35%,#151a35 67%);box-shadow:0 0 100px rgba(109,224,255,.22)}.mini{font-family:"DM Mono";font-size:12px;color:var(--muted)}.stat{font-size:35px;font-weight:800}
+section{padding:110px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:45px}.section-head h2{font-size:clamp(35px,5vw,62px);letter-spacing:-3px;margin:0}.section-head p{max-width:440px;color:var(--muted);line-height:1.7}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:24px}.about .card{padding:34px}.big{font-size:25px;line-height:1.55}.muted{color:var(--muted);line-height:1.8}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{padding:25px}.skill h3{margin:0 0 15px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font:12px "DM Mono";padding:8px 10px;border:1px solid var(--line);border-radius:99px;color:#cdd2dd}
+.timeline{display:grid;gap:16px}.job{padding:25px 28px;display:grid;grid-template-columns:120px 1fr auto;gap:25px;align-items:start}.job h3{margin:0;font-size:19px}.job p{margin:8px 0 0;color:var(--muted);line-height:1.65}.year{font:12px "DM Mono";color:var(--accent)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{min-height:280px;padding:30px;position:relative;overflow:hidden}.project:after{content:"↗";position:absolute;right:25px;top:20px;font-size:28px;color:var(--accent)}.num{font:12px "DM Mono";color:var(--accent2)}.project h3{font-size:30px;letter-spacing:-1.5px;margin:40px 0 12px}.project p{color:var(--muted);max-width:480px;line-height:1.7}
+.contact{text-align:center;padding:120px 0}.contact h2{font-size:clamp(46px,8vw,96px);letter-spacing:-5px;margin:12px 0 22px}.contact p{color:var(--muted)}.email{display:inline-block;margin-top:25px;color:var(--accent);font-size:clamp(20px,3vw,34px);font-weight:800;border-bottom:2px solid var(--accent)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font:12px "DM Mono"}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){nav{padding:12px 15px}.navlinks{display:none}.hero-grid,.about{grid-template-columns:1fr}.hero{padding:130px 0 70px}h1{letter-spacing:-4px}.profile{min-height:330px}.skills,.projects{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:10px}.section-head{display:block}.section-head p{margin-top:15px}.wrap{padding:0 18px}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#home">SP<span>_</span>PORTFOLIO</a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<main id="home">
+<div class="wrap hero"><div class="hero-grid">
+<div class="reveal">
+<div class="eyebrow">AI • DATA • INTELLIGENCE</div>
+<h1>SHRIVALLABH<br><span class="outline">PATIL.</span></h1>
+<p class="intro">AI & Data Science student building intelligent systems, predictive models, and practical digital experiences through data, machine learning, and modern web technologies.</p>
+<div class="actions"><a class="btn primary" href="#projects">View My Work ↓</a><a class="btn" href="#contact">Let's Connect</a></div>
+</div>
+<div class="card profile reveal">
+<div class="mini">CURRENT FOCUS / 2026</div><div class="orb"></div>
+<div><div class="stat">AI × DATA</div><div class="mini">Machine Learning · LLM Evaluation · Web Development</div></div>
+</div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<div class="section-head reveal"><h2>ABOUT ME<span style="color:var(--accent)">.</span></h2><p>I enjoy turning complex problems and raw data into useful, understandable solutions.</p></div>
+<div class="about">
+<div class="card reveal"><p class="big">I am a <b>Artificial Intelligence & Data Science</b> student with hands-on experience in machine learning, data analysis, LLM post-training and web development.</p></div>
+<div class="card reveal"><p class="muted">My work includes data preprocessing, feature engineering, predictive modeling, prompt engineering and evaluating AI-generated outputs. I am passionate about using AI and data-driven approaches to solve real-world problems.</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head reveal"><h2>SKILLS<span style="color:var(--accent)">.</span></h2><p>A combination of data, AI, programming and web development tools.</p></div>
+<div class="skills">
+<div class="card skill reveal"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">JavaScript</span></div></div>
+<div class="card skill reveal"><h3>Machine Learning</h3><div class="tags"><span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">Model Evaluation</span><span class="tag">Scikit-learn</span></div></div>
+<div class="card skill reveal"><h3>Data & AI</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">EDA</span><span class="tag">Feature Engineering</span><span class="tag">Prompt Engineering</span><span class="tag">LLM Evaluation</span></div></div>
+<div class="card skill reveal"><h3>Visualization</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Dashboards</span><span class="tag">Data Analysis</span></div></div>
+<div class="card skill reveal"><h3>Web Development</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></div></div>
+<div class="card skill reveal"><h3>AI Workflows</h3><div class="tags"><span class="tag">Data Annotation</span><span class="tag">Output Evaluation</span><span class="tag">Optimization</span></div></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="section-head reveal"><h2>EXPERIENCE<span style="color:var(--accent)">.</span></h2><p>Learning by building across web development, data science and LLM systems.</p></div>
+<div class="timeline">
+<div class="card job reveal"><div class="year">2026</div><div><h3>Ethara AI — LLM Post Training Intern</h3><p>Improved LLM response quality through data annotation, prompt engineering, evaluation and refinement of model outputs.</p></div><div class="mini">AI</div></div>
+<div class="card job reveal"><div class="year">2025</div><div><h3>Treedevelopers Technologies — Web Developer</h3><p>Designed responsive web pages, improved UI/UX, integrated front-end systems and tested applications for compatibility.</p></div><div class="mini">WEB</div></div>
+<div class="card job reveal"><div class="year">2024</div><div><h3>Prodigy InfoTech — Data Science Intern</h3><p>Worked on machine learning models, preprocessing, feature engineering, exploratory data analysis and visualization.</p></div><div class="mini">DATA</div></div>
+<div class="card job reveal"><div class="year">2024</div><div><h3>Forage — Data Science Virtual Experience</h3><p>Applied data cleaning and feature engineering techniques, built predictive models and communicated insights through reports and dashboards.</p></div><div class="mini">ML</div></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head reveal"><h2>SELECTED<br>PROJECTS<span style="color:var(--accent)">.</span></h2><p>A selection of projects combining AI, machine learning, analytics and application development.</p></div>
+<div class="projects">
+<div class="card project reveal"><div class="num">01 / AI</div><h3>AI Resume Analyzer</h3><p>LLM-based system that analyzes resumes against job descriptions and generates scores and improvement suggestions using NLP and prompt engineering.</p></div>
+<div class="card project reveal"><div class="num">02 / MACHINE LEARNING</div><h3>Customer Churn Prediction</h3><p>Classification-based model for predicting customer churn, supported by data analysis and Tableau visualizations.</p></div>
+<div class="card project reveal"><div class="num">03 / FULL STACK</div><h3>Online Voting System</h3><p>Secure voting application built with Java, JSP and MySQL, including voter registration, administration and result display modules.</p></div>
+<div class="card project reveal"><div class="num">04 / PREDICTIVE ANALYTICS</div><h3>Sales Prediction System</h3><p>Machine learning project that uses historical data to forecast future sales trends and generate actionable business insights.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap contact reveal">
+<div class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</div><h2>LET'S BUILD<br>SOMETHING <span style="color:var(--accent)">SMART.</span></h2>
+<p>Open to opportunities, collaborations and interesting AI & Data Science projects.</p>
+<a class="email" href="mailto:shrivallabhpatil1477@gmail.com">shrivallabhpatil1477@gmail.com</a>
+<div style="margin-top:20px">
+  <a class="btn" href="https://www.linkedin.com/in/shrivallabh-patil-335b9824b/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 SHRIVALLABH PATIL / BUILT WITH CURIOSITY + CODE</div></footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
